@@ -42,13 +42,22 @@
                     "scale" : "1.05"
                 });
                 $("#status").text("Mouse berada di atas kartu!");
-            });
+            },
+            function() {
+                $(this).css({
+                    "background-color" : "white",
+                    "border-color" : "#cccccc",
+                    "scale" : "1"
+                });
+                $("#status").text("Arahkan mouse ke Kartu!");
+            }
+        )
         });
         //]]>
     </script>
 </head>
 <body>
-    <h1>Conroh jQuery Hover</h1>
+    <h1>Contoh jQuery Hover</h1>
 
     <p id="status">Arahkan mouse ke kartu!</p>
 
@@ -59,5 +68,4 @@
         <p>Lokasi : Universitas Atma Jaya Yogyakarta</p>
     </div>
 </body>
-
 </html>
